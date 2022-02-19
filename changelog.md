@@ -94,6 +94,6 @@
 	- Fixed few issues
 	- DB in docker now consistent
 
-- 19.02.2022
+- 20.02.2022
 	- Added the module reverseshell (python only right now)
 	- Required attributes for modules
