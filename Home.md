@@ -57,7 +57,7 @@ NOTE : This is a hobby project and is solely created for educational/learning pu
 - You should be greeted with SpyderC2 server console. Now follow the below steps to try out the framework
 
 
-## How to use:
+## How to use
 
 - First run a listener, by running http. Check in the logs if the listener is started successfully.
 
