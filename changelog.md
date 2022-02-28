@@ -97,3 +97,6 @@
 - 20.02.2022
 	- Added the module reverseshell (python only right now)
 	- Required attributes for modules
+
+- 28.02.2022
+        - Beautifying logs Part 1 : Beautified some of the menus accessible from the server console
