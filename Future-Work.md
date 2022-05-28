@@ -1,18 +1,17 @@
 ## Future Work
-
 - Major
-
 	- http payload encryption
 	- TLS
 	- New modules
 		- upload files
 		- dialog box popup for creds
 		- keylogger
+	- A better way to show the module output
+	- Stager for android
 	- Unit test
 		- Server starts
 		- Modules
-        - A better way to show the module output
-        - Stager for android
+
 
 
 - Medium
@@ -20,6 +19,7 @@
 	- Debug mode for the stager
 	- search
 	- Delay and Jitter
+	- Execute the module code in memory instead of writing to files
 
 - Minor
 	- Modules should have admin required attribute and based on that they should be allowed to execute
