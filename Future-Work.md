@@ -6,7 +6,7 @@
 		- upload files
 		- dialog box popup for creds
 		- keylogger
-                - rootkit to hide the stager process and the stager file : https://www.youtube.com/watch?v=6CFnK20EyUU
+		- rootkit to hide the stager process and the stager file : https://www.youtube.com/watch?v=6CFnK20EyUU                - 
 	- A better way to show the module output
 	- Stager for android
 	- Unit test
