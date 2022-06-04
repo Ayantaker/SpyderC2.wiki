@@ -100,3 +100,8 @@
 
 - 28.02.2022
         - Beautifying logs Part 1 : Beautified some of the menus accessible from the server console
+
+- 28.05.2022
+        - SpyderC2 can now generate stager in form of APK. Generates for x86 Android
+- 05.06.2022
+        - Android Stager generation in docker support, which is the recommended way to do
